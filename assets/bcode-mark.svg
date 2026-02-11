@@ -1,0 +1,31 @@
+<svg width="255" height="210" viewBox="0 0 255 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cyanGrad" x1="20" y1="10" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1AA7E0" />
+      <stop offset="1" stop-color="#13D7E7" />
+    </linearGradient>
+    <linearGradient id="violetGrad" x1="120" y1="70" x2="238" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B20FF" />
+      <stop offset="1" stop-color="#6811D4" />
+    </linearGradient>
+  </defs>
+
+  <path d="M25 8H92L60 178H4L25 8Z" fill="url(#cyanGrad)" />
+
+  <path
+    d="M116 67L148 84V123L116 141L61 172L69 133L111 103L75 81L83 47L116 67Z"
+    fill="url(#cyanGrad)"
+  />
+
+  <path
+    d="M171 78L243 40L236 89L186 113L223 133L217 176L157 145V100L171 78Z"
+    fill="url(#violetGrad)"
+  />
+
+  <rect x="2" y="194" width="6" height="6" rx="2" fill="#0FD8E9" />
+  <rect x="26" y="190" width="11" height="11" rx="2" fill="#14D2E8" />
+  <rect x="55" y="186" width="15" height="15" rx="2" fill="#17CDE7" />
+  <rect x="87" y="182" width="20" height="20" rx="2" fill="#1BBEE6" />
+  <rect x="126" y="178" width="27" height="27" rx="2" fill="#19B7E8" />
+  <rect x="172" y="173" width="36" height="36" rx="2" fill="#1AA7E0" />
+</svg>

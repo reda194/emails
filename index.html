@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="حزمة تقنية مجانية لمدة 30 يومًا للجمعيات الأهلية من شركة رمز الأعمال لتقنية المعلومات."
+    />
+    <title>حزمة تقنية مجانية لمدة 30 يومًا | رمز الأعمال</title>
+    <style>
+@import url("https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800;900&display=swap");
+
+:root {
+  --bg-1: #07131f;
+  --bg-2: #0a2230;
+  --card: rgba(9, 27, 40, 0.7);
+  --stroke: rgba(121, 195, 255, 0.22);
+  --text: #e9f5ff;
+  --muted: #a8c7dd;
+  --cyan: #11d3eb;
+  --cyan-2: #1ea5f2;
+  --violet: #8f19ff;
+  --shadow: 0 30px 100px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Alexandria", "Segoe UI", Tahoma, Arial, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(1200px 700px at 80% -10%, rgba(143, 25, 255, 0.16), transparent 60%),
+    radial-gradient(1000px 600px at -10% 10%, rgba(17, 211, 235, 0.14), transparent 58%),
+    linear-gradient(150deg, var(--bg-1), var(--bg-2) 60%, #081521);
+  position: relative;
+  overflow-x: hidden;
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 3px 3px;
+  opacity: 0.15;
+}
+
+.page {
+  width: min(1080px, calc(100% - 2.2rem));
+  margin: 2.4rem auto 3.3rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(16, 40, 58, 0.82), var(--card));
+  border: 1px solid var(--stroke);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(1.4rem, 2.2vw, 2.1rem);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  pointer-events: none;
+  background:
+    radial-gradient(600px 220px at 20% -20%, rgba(17, 211, 235, 0.12), transparent 70%),
+    radial-gradient(520px 220px at 85% -25%, rgba(143, 25, 255, 0.12), transparent 70%);
+}
+
+.brand {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.8rem;
+}
+
+.brand-logo {
+  width: 72px;
+  height: auto;
+  filter: drop-shadow(0 12px 20px rgba(20, 174, 240, 0.35));
+}
+
+.brand-ar {
+  font-family: "Alexandria", "Segoe UI", Tahoma, Arial, sans-serif;
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.brand-en {
+  margin: 0.25rem 0 0;
+  letter-spacing: 0.09em;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.chip {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin: 0.4rem 0 0;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(17, 211, 235, 0.45);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #b8f8ff;
+  background: rgba(17, 211, 235, 0.08);
+}
+
+h1,
+h2 {
+  font-family: "Alexandria", "Segoe UI", Tahoma, Arial, sans-serif;
+  margin: 0;
+  letter-spacing: 0;
+}
+
+h1 {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.95rem;
+  font-size: clamp(1.7rem, 3vw, 2.9rem);
+  font-weight: 900;
+  line-height: 1.25;
+  max-width: 22ch;
+  background: linear-gradient(180deg, #f4fbff, #d2ecff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+h2 {
+  font-size: clamp(1.2rem, 1.8vw, 1.55rem);
+  font-weight: 800;
+  margin-bottom: 0.7rem;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.8rem;
+  margin-bottom: 0;
+  color: var(--muted);
+  max-width: 58ch;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.urgency {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.7rem;
+  margin-bottom: 0;
+  color: #ccf3ff;
+  font-weight: 800;
+  font-size: 1.03rem;
+}
+
+.actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.15rem;
+}
+
+.btn {
+  text-decoration: none;
+  border-radius: 12px;
+  padding: 0.8rem 1.1rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  color: #03131f;
+  background: linear-gradient(120deg, var(--cyan), var(--cyan-2));
+  box-shadow: 0 18px 36px rgba(16, 182, 238, 0.35);
+}
+
+.btn-secondary {
+  color: #f5fbff;
+  background: linear-gradient(140deg, rgba(143, 25, 255, 0.8), rgba(66, 112, 255, 0.82));
+  box-shadow: 0 18px 36px rgba(108, 67, 255, 0.3);
+}
+
+.btn-ghost {
+  color: #ddf4ff;
+  border: 1px solid rgba(149, 214, 255, 0.4);
+  background: rgba(7, 26, 38, 0.55);
+}
+
+.highlights {
+  position: relative;
+  z-index: 1;
+  margin-top: 1.1rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.highlights p {
+  margin: 0;
+  padding: 0.85rem;
+  background: rgba(5, 23, 33, 0.62);
+  border: 1px solid rgba(126, 197, 243, 0.25);
+  border-radius: 13px;
+  line-height: 1.55;
+  color: #d6edff;
+  font-size: 0.93rem;
+  font-weight: 500;
+}
+
+.contact-strip {
+  position: relative;
+  z-index: 1;
+  margin-top: 0.9rem;
+  padding: 0.9rem;
+  border-radius: 14px;
+  border: 1px solid rgba(152, 215, 255, 0.28);
+  background: linear-gradient(120deg, rgba(8, 32, 47, 0.8), rgba(8, 32, 47, 0.45));
+}
+
+.contact-strip p {
+  margin: 0;
+  color: #cdeaff;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.contact-strip p + p {
+  margin-top: 0.3rem;
+}
+
+.contact-strip a {
+  color: #7ee9ff;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.grid .card,
+.assurance,
+.cta {
+  padding: 1.25rem;
+}
+
+ul {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  line-height: 1.85;
+  color: #d4ebff;
+}
+
+.assurance ul {
+  margin-bottom: 0.15rem;
+}
+
+ol {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  line-height: 1.85;
+  color: #d4ebff;
+}
+
+ol strong {
+  color: #f6feff;
+}
+
+.cta {
+  text-align: center;
+}
+
+.cta p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.cta .actions {
+  justify-content: center;
+}
+
+.footer {
+  padding: 0.65rem 0.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem 1.2rem;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #b9dcf1;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover {
+  color: #eff8ff;
+}
+
+.reveal {
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+.delay-1 {
+  animation-delay: 0.1s;
+}
+
+.delay-2 {
+  animation-delay: 0.2s;
+}
+
+.delay-3 {
+  animation-delay: 0.3s;
+}
+
+.sticky-cta {
+  position: fixed;
+  inset-inline: 0.8rem;
+  bottom: 0.8rem;
+  z-index: 20;
+  display: none;
+  grid-template-columns: 0.9fr 1.3fr;
+  gap: 0.55rem;
+}
+
+.sticky-cta a {
+  text-align: center;
+  text-decoration: none;
+  border-radius: 12px;
+  padding: 0.78rem 0.8rem;
+  font-weight: 700;
+  border: 1px solid rgba(167, 216, 255, 0.35);
+}
+
+.sticky-cta a:first-child {
+  color: #f0f9ff;
+  background: rgba(6, 30, 45, 0.88);
+}
+
+.sticky-cta a:last-child {
+  color: #03131f;
+  background: linear-gradient(120deg, var(--cyan), var(--cyan-2));
+  box-shadow: 0 16px 30px rgba(13, 169, 230, 0.28);
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlights {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100% - 1rem, 1080px);
+    margin-top: 0.8rem;
+    margin-bottom: 5.3rem;
+  }
+
+  .card {
+    border-radius: 18px;
+  }
+
+  .hero,
+  .grid .card,
+  .assurance,
+  .cta {
+    padding: 1rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .sticky-cta {
+    display: grid;
+  }
+}
+
+    </style>
+  </head>
+  <body>
+    <div class="grain"></div>
+
+    <main class="page">
+      <header class="hero card reveal">
+        <div class="brand">
+          <svg class="brand-logo" width="255" height="210" viewBox="0 0 255 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cyanGrad" x1="20" y1="10" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1AA7E0" />
+      <stop offset="1" stop-color="#13D7E7" />
+    </linearGradient>
+    <linearGradient id="violetGrad" x1="120" y1="70" x2="238" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B20FF" />
+      <stop offset="1" stop-color="#6811D4" />
+    </linearGradient>
+  </defs>
+
+  <path d="M25 8H92L60 178H4L25 8Z" fill="url(#cyanGrad)" />
+
+  <path
+    d="M116 67L148 84V123L116 141L61 172L69 133L111 103L75 81L83 47L116 67Z"
+    fill="url(#cyanGrad)"
+  />
+
+  <path
+    d="M171 78L243 40L236 89L186 113L223 133L217 176L157 145V100L171 78Z"
+    fill="url(#violetGrad)"
+  />
+
+  <rect x="2" y="194" width="6" height="6" rx="2" fill="#0FD8E9" />
+  <rect x="26" y="190" width="11" height="11" rx="2" fill="#14D2E8" />
+  <rect x="55" y="186" width="15" height="15" rx="2" fill="#17CDE7" />
+  <rect x="87" y="182" width="20" height="20" rx="2" fill="#1BBEE6" />
+  <rect x="126" y="178" width="27" height="27" rx="2" fill="#19B7E8" />
+  <rect x="172" y="173" width="36" height="36" rx="2" fill="#1AA7E0" />
+</svg>
+
+          <div>
+            <p class="brand-ar">رمز الأعمال</p>
+            <p class="brand-en">BUSINESS CODE</p>
+          </div>
+        </div>
+
+        <p class="chip">عرض حصري للجمعيات الأهلية</p>
+        <h1>احصل على حزمة تقنية مجانية لمدة 30 يومًا للجمعيات</h1>
+        <p class="hero-copy">
+          بداية احترافية سريعة لرفع حضور جمعيتكم رقميًا: بريد مؤسسي + تصميم وتجهيز أولي للصفحة
+          الرئيسية، بدون أي التزامات مالية.
+        </p>
+        <p class="urgency">
+          تواصلوا الآن، ونبدأ معكم مباشرة بخطوات التفعيل خلال وقت قصير.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/966582063735" target="_blank" rel="noopener noreferrer">
+            فعّل التجربة عبر واتساب
+          </a>
+          <a class="btn btn-secondary" href="tel:+966582063735">اتصال مباشر الآن</a>
+          <a class="btn btn-ghost" href="mailto:info@bcode.net.sa">تواصل عبر البريد</a>
+        </div>
+
+        <div class="highlights">
+          <p>3 حسابات بريد احترافية باسم نطاق الجمعية</p>
+          <p>تصميم مبدئي وتجهيز الصفحة الرئيسية</p>
+          <p>الخدمة مجانية بالكامل لمدة 30 يومًا</p>
+        </div>
+        <div class="contact-strip">
+          <p>
+            للتفعيل الفوري: <a href="tel:+966582063735">+966 58 206 3735</a>
+          </p>
+          <p>أو واتساب برسالة مختصرة: <strong>نرغب بالتجربة</strong>.</p>
+        </div>
+      </header>
+
+      <section class="grid reveal delay-1">
+        <article class="card">
+          <h2>ماذا تشمل الحزمة؟</h2>
+          <ul>
+            <li>إعداد 3 بريد إلكتروني احترافي باسم نطاق الجمعية (مثل: info@, admin@, finance@).</li>
+            <li>تصميم مبدئي وتجهيز الصفحة الرئيسية لموقع الجمعية بما يليق بالهوية.</li>
+            <li>تفعيل سريع وتهيئة تقنية بالكامل خلال فترة التجربة.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h2>كيف تبدأ خلال 60 ثانية؟</h2>
+          <ol>
+            <li>أرسلوا كلمة: <strong>نرغب بالتجربة</strong> عبر واتساب أو البريد.</li>
+            <li>أرسلوا اسم الدومين الحالي (إن وجد).</li>
+            <li>نبدأ التهيئة ونعيد لكم تفاصيل الانطلاق مباشرة.</li>
+          </ol>
+        </article>
+      </section>
+
+      <section class="card assurance reveal delay-2">
+        <h2>ميزة هذه المبادرة</h2>
+        <ul>
+          <li>لا رسوم مخفية، ولا التزامات مالية أثناء الفترة التجريبية.</li>
+          <li>تجربة عملية توضح أثر التحول الرقمي قبل أي قرار تطوير إضافي.</li>
+          <li>إمكانية التوسعة لاحقًا فقط بعد اعتماد التصميم ووفق احتياج الجمعية.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/966582063735" target="_blank" rel="noopener noreferrer">
+            أرسل الآن: نرغب بالتجربة
+          </a>
+          <a class="btn btn-secondary" href="tel:+966582063735">اتصال سريع</a>
+        </div>
+      </section>
+
+      <section class="card cta reveal delay-3">
+        <h2>جاهزين نبدأ معكم اليوم</h2>
+        <p>أرسل اسم الدومين الحالي (إن وجد) أو فقط كلمة: <strong>نرغب بالتجربة</strong>.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:info@bcode.net.sa?subject=طلب%20تفعيل%20التجربة%20المجانية%2030%20يوم">
+            إرسال طلب التفعيل الآن
+          </a>
+          <a class="btn btn-ghost" href="https://www.bcode.net.sa" target="_blank" rel="noopener noreferrer">
+            زيارة الموقع الرسمي
+          </a>
+        </div>
+      </section>
+
+      <footer class="footer reveal delay-3">
+        <a href="https://www.bcode.net.sa" target="_blank" rel="noopener noreferrer">www.bcode.net.sa</a>
+        <a href="https://wa.me/966582063735" target="_blank" rel="noopener noreferrer">WhatsApp: +966 58 206 3735</a>
+        <a href="mailto:info@bcode.net.sa">info@bcode.net.sa</a>
+      </footer>
+    </main>
+
+    <div class="sticky-cta" aria-hidden="true">
+      <a href="tel:+966582063735">اتصال مباشر</a>
+      <a href="https://wa.me/966582063735" target="_blank" rel="noopener noreferrer">واتساب الآن</a>
+    </div>
+  </body>
+</html>
